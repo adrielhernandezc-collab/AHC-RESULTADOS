@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-01",
-  "generado_utc": "2026-12-01T10:04:11+00:00",
-  "datos_hasta": "2026-11-30",
+  "fecha": "2026-12-02",
+  "generado_utc": "2026-12-02T16:56:47+00:00",
+  "datos_hasta": "2026-12-02",
   "estado": "ok",
   "mensaje": "8 candidata(s) seleccionadas.",
   "benchmark": "SPY",
@@ -9,67 +9,118 @@
     {
       "ticker": "REGN",
       "sector": "Health Care",
-      "precio": 969.6,
-      "stop": 867.792,
+      "precio": 1007.495,
+      "stop": 901.708,
       "stop_pct": 0.105,
-      "objetivo": 1212.0,
+      "objetivo": 1259.3687,
       "rr": 2.38,
-      "ret6": 0.6178,
-      "rsi": 62.06,
+      "ret6": 0.6313,
+      "rsi": 68.01,
       "puntos": 69.5,
       "notas": [
         "Health Care",
         "ventas +36%",
         "beneficios +36%",
-        "analistas +2%"
+        "analistas -1%"
       ]
     },
     {
       "ticker": "CRL",
       "sector": "Health Care",
-      "precio": 346.64,
-      "stop": 299.8057,
-      "stop_pct": 0.1351,
-      "objetivo": 433.3,
-      "rr": 1.85,
-      "ret6": 0.9039,
-      "rsi": 56.22,
-      "puntos": 67.4,
+      "precio": 362.3001,
+      "stop": 314.0522,
+      "stop_pct": 0.1332,
+      "objetivo": 452.8751,
+      "rr": 1.88,
+      "ret6": 1.0142,
+      "rsi": 61.77,
+      "puntos": 67.5,
       "notas": [
         "Health Care",
         "ventas -2%",
         "beneficios +524%",
-        "analistas +1%"
+        "analistas -3%"
+      ]
+    },
+    {
+      "ticker": "RVTY",
+      "sector": "Health Care",
+      "precio": 157.24,
+      "stop": 137.6227,
+      "stop_pct": 0.1248,
+      "objetivo": 196.55,
+      "rr": 2.0,
+      "ret6": 0.5574,
+      "rsi": 54.71,
+      "puntos": 63.8,
+      "notas": [
+        "Health Care",
+        "beneficios +38%",
+        "analistas +9%"
       ]
     },
     {
       "ticker": "BDX",
       "sector": "Health Care",
-      "precio": 216.79,
-      "stop": 194.027,
+      "precio": 215.55,
+      "stop": 192.9173,
       "stop_pct": 0.105,
-      "objetivo": 270.9875,
+      "objetivo": 269.4375,
       "rr": 2.38,
-      "ret6": 0.5111,
-      "rsi": 62.23,
-      "puntos": 60.6,
+      "ret6": 0.4996,
+      "rsi": 58.7,
+      "puntos": 59.5,
       "notas": [
         "Health Care",
         "beneficios +49%",
-        "analistas +4%"
+        "analistas +5%"
+      ]
+    },
+    {
+      "ticker": "ROP",
+      "sector": "Information Technology",
+      "precio": 491.94,
+      "stop": 440.2863,
+      "stop_pct": 0.105,
+      "objetivo": 614.925,
+      "rr": 2.38,
+      "ret6": 0.4905,
+      "rsi": 68.44,
+      "puntos": 58.6,
+      "notas": [
+        "Information Technology",
+        "beneficios +33%",
+        "analistas -5%"
+      ]
+    },
+    {
+      "ticker": "BBY",
+      "sector": "Consumer Discretionary",
+      "precio": 104.06,
+      "stop": 93.0383,
+      "stop_pct": 0.1059,
+      "objetivo": 130.075,
+      "rr": 2.36,
+      "ret6": 0.4854,
+      "rsi": 58.52,
+      "puntos": 58.0,
+      "notas": [
+        "Consumer Discretionary",
+        "beneficios +152%",
+        "analistas -4%"
       ]
     },
     {
       "ticker": "ALLE",
       "sector": "Industrials",
-      "precio": 191.13,
-      "stop": 171.0614,
+      "precio": 191.465,
+      "stop": 171.3612,
       "stop_pct": 0.105,
-      "objetivo": 238.9125,
+      "objetivo": 239.3312,
       "rr": 2.38,
-      "ret6": 0.4793,
-      "rsi": 62.14,
-      "puntos": 57.4,
+      "ret6": 0.4829,
+      "rsi": 61.78,
+      "puntos": 57.8,
       "notas": [
         "Industrials",
         "beneficios +19%",
@@ -77,71 +128,19 @@
       ]
     },
     {
-      "ticker": "MCK",
+      "ticker": "TMO",
       "sector": "Health Care",
-      "precio": 1076.64,
-      "stop": 963.5928,
+      "precio": 697.82,
+      "stop": 624.5489,
       "stop_pct": 0.105,
-      "objetivo": 1345.8,
+      "objetivo": 872.275,
       "rr": 2.38,
-      "ret6": 0.4667,
-      "rsi": 59.77,
-      "puntos": 56.2,
+      "ret6": 0.475,
+      "rsi": 53.54,
+      "puntos": 57.0,
       "notas": [
         "Health Care",
-        "beneficios +17%",
-        "analistas +9%"
-      ]
-    },
-    {
-      "ticker": "LH",
-      "sector": "Health Care",
-      "precio": 370.44,
-      "stop": 331.5438,
-      "stop_pct": 0.105,
-      "objetivo": 463.05,
-      "rr": 2.38,
-      "ret6": 0.448,
-      "rsi": 61.32,
-      "puntos": 54.3,
-      "notas": [
-        "Health Care",
-        "analistas +6%"
-      ]
-    },
-    {
-      "ticker": "CAH",
-      "sector": "Health Care",
-      "precio": 280.81,
-      "stop": 251.3249,
-      "stop_pct": 0.105,
-      "objetivo": 351.0125,
-      "rr": 2.38,
-      "ret6": 0.4454,
-      "rsi": 65.68,
-      "puntos": 54.1,
-      "notas": [
-        "Health Care",
-        "beneficios +27%",
-        "analistas +7%"
-      ]
-    },
-    {
-      "ticker": "MTD",
-      "sector": "Health Care",
-      "precio": 1703.42,
-      "stop": 1524.5609,
-      "stop_pct": 0.105,
-      "objetivo": 2129.2751,
-      "rr": 2.38,
-      "ret6": 0.4392,
-      "rsi": 53.1,
-      "puntos": 53.4,
-      "notas": [
-        "Health Care",
-        "beneficios +16%",
-        "deuda alta (2606%)",
-        "analistas +2%"
+        "analistas +8%"
       ]
     }
   ]
