@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-02",
-  "generado_utc": "2026-12-02T16:56:47+00:00",
-  "datos_hasta": "2026-12-02",
+  "fecha": "2026-12-03",
+  "generado_utc": "2026-12-03T21:06:02+00:00",
+  "datos_hasta": "2026-12-03",
   "estado": "ok",
   "mensaje": "8 candidata(s) seleccionadas.",
   "benchmark": "SPY",
@@ -9,32 +9,32 @@
     {
       "ticker": "REGN",
       "sector": "Health Care",
-      "precio": 1007.495,
-      "stop": 901.708,
+      "precio": 1001.37,
+      "stop": 896.2261,
       "stop_pct": 0.105,
-      "objetivo": 1259.3687,
+      "objetivo": 1251.7125,
       "rr": 2.38,
-      "ret6": 0.6313,
-      "rsi": 68.01,
-      "puntos": 69.5,
+      "ret6": 0.5962,
+      "rsi": 67.19,
+      "puntos": 69.1,
       "notas": [
         "Health Care",
         "ventas +36%",
         "beneficios +36%",
-        "analistas -1%"
+        "analistas -0%"
       ]
     },
     {
       "ticker": "CRL",
       "sector": "Health Care",
-      "precio": 362.3001,
-      "stop": 314.0522,
-      "stop_pct": 0.1332,
-      "objetivo": 452.8751,
-      "rr": 1.88,
-      "ret6": 1.0142,
-      "rsi": 61.77,
-      "puntos": 67.5,
+      "precio": 359.75,
+      "stop": 312.2239,
+      "stop_pct": 0.1321,
+      "objetivo": 449.6875,
+      "rr": 1.89,
+      "ret6": 0.9363,
+      "rsi": 60.34,
+      "puntos": 67.6,
       "notas": [
         "Health Care",
         "ventas -2%",
@@ -45,65 +45,31 @@
     {
       "ticker": "RVTY",
       "sector": "Health Care",
-      "precio": 157.24,
-      "stop": 137.6227,
-      "stop_pct": 0.1248,
-      "objetivo": 196.55,
-      "rr": 2.0,
-      "ret6": 0.5574,
-      "rsi": 54.71,
-      "puntos": 63.8,
+      "precio": 155.855,
+      "stop": 136.949,
+      "stop_pct": 0.1213,
+      "objetivo": 194.8187,
+      "rr": 2.06,
+      "ret6": 0.5237,
+      "rsi": 53.1,
+      "puntos": 60.6,
       "notas": [
         "Health Care",
         "beneficios +38%",
-        "analistas +9%"
-      ]
-    },
-    {
-      "ticker": "BDX",
-      "sector": "Health Care",
-      "precio": 215.55,
-      "stop": 192.9173,
-      "stop_pct": 0.105,
-      "objetivo": 269.4375,
-      "rr": 2.38,
-      "ret6": 0.4996,
-      "rsi": 58.7,
-      "puntos": 59.5,
-      "notas": [
-        "Health Care",
-        "beneficios +49%",
-        "analistas +5%"
-      ]
-    },
-    {
-      "ticker": "ROP",
-      "sector": "Information Technology",
-      "precio": 491.94,
-      "stop": 440.2863,
-      "stop_pct": 0.105,
-      "objetivo": 614.925,
-      "rr": 2.38,
-      "ret6": 0.4905,
-      "rsi": 68.44,
-      "puntos": 58.6,
-      "notas": [
-        "Information Technology",
-        "beneficios +33%",
-        "analistas -5%"
+        "analistas +10%"
       ]
     },
     {
       "ticker": "BBY",
       "sector": "Consumer Discretionary",
-      "precio": 104.06,
-      "stop": 93.0383,
-      "stop_pct": 0.1059,
-      "objetivo": 130.075,
-      "rr": 2.36,
-      "ret6": 0.4854,
-      "rsi": 58.52,
-      "puntos": 58.0,
+      "precio": 104.48,
+      "stop": 93.5049,
+      "stop_pct": 0.105,
+      "objetivo": 130.6,
+      "rr": 2.38,
+      "ret6": 0.507,
+      "rsi": 59.26,
+      "puntos": 60.2,
       "notas": [
         "Consumer Discretionary",
         "beneficios +152%",
@@ -113,34 +79,68 @@
     {
       "ticker": "ALLE",
       "sector": "Industrials",
-      "precio": 191.465,
-      "stop": 171.3612,
+      "precio": 192.75,
+      "stop": 172.5112,
       "stop_pct": 0.105,
-      "objetivo": 239.3312,
+      "objetivo": 240.9375,
       "rr": 2.38,
-      "ret6": 0.4829,
-      "rsi": 61.78,
-      "puntos": 57.8,
+      "ret6": 0.4901,
+      "rsi": 63.45,
+      "puntos": 58.5,
       "notas": [
         "Industrials",
         "beneficios +19%",
-        "analistas +1%"
+        "analistas +0%"
       ]
     },
     {
-      "ticker": "TMO",
-      "sector": "Health Care",
-      "precio": 697.82,
-      "stop": 624.5489,
+      "ticker": "ROP",
+      "sector": "Information Technology",
+      "precio": 485.5,
+      "stop": 434.5225,
       "stop_pct": 0.105,
-      "objetivo": 872.275,
+      "objetivo": 606.875,
       "rr": 2.38,
-      "ret6": 0.475,
-      "rsi": 53.54,
-      "puntos": 57.0,
+      "ret6": 0.4706,
+      "rsi": 64.48,
+      "puntos": 56.6,
+      "notas": [
+        "Information Technology",
+        "beneficios +33%",
+        "analistas -3%"
+      ]
+    },
+    {
+      "ticker": "BDX",
+      "sector": "Health Care",
+      "precio": 215.13,
+      "stop": 192.5414,
+      "stop_pct": 0.105,
+      "objetivo": 268.9125,
+      "rr": 2.38,
+      "ret6": 0.4571,
+      "rsi": 57.71,
+      "puntos": 55.2,
       "notas": [
         "Health Care",
-        "analistas +8%"
+        "beneficios +49%",
+        "analistas +5%"
+      ]
+    },
+    {
+      "ticker": "LH",
+      "sector": "Health Care",
+      "precio": 376.75,
+      "stop": 337.1913,
+      "stop_pct": 0.105,
+      "objetivo": 470.9375,
+      "rr": 2.38,
+      "ret6": 0.4495,
+      "rsi": 63.43,
+      "puntos": 54.5,
+      "notas": [
+        "Health Care",
+        "analistas +4%"
       ]
     }
   ]
