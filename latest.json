@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-12",
-  "generado_utc": "2026-12-12T11:19:15+00:00",
-  "datos_hasta": "2026-12-11",
+  "fecha": "2026-12-16",
+  "generado_utc": "2026-12-16T09:34:39+00:00",
+  "datos_hasta": "2026-12-14",
   "estado": "mercado_bajista",
-  "mensaje": "2026-12-12: el mercado (SPY) está por debajo de su media de 200 días. Hoy no se generan avisos de compra.",
+  "mensaje": "2026-12-16: el mercado (SPY) está por debajo de su media de 200 días. Hoy no se generan avisos de compra.",
   "benchmark": "SPY",
   "candidatas": []
 }
