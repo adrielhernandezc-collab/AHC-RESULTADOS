@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-25",
-  "generado_utc": "2026-12-25T01:31:24+00:00",
-  "datos_hasta": "2026-12-23",
+  "fecha": "2026-12-26",
+  "generado_utc": "2026-12-26T01:28:35+00:00",
+  "datos_hasta": "2026-12-24",
   "estado": "ok",
   "mensaje": "8 candidata(s) seleccionadas.",
   "benchmark": "SPY",
@@ -9,68 +9,68 @@
     {
       "ticker": "PTC",
       "sector": "Information Technology",
-      "precio": 196.43,
-      "stop": 175.8048,
+      "precio": 196.94,
+      "stop": 176.2613,
       "stop_pct": 0.105,
-      "objetivo": 245.5375,
+      "objetivo": 246.175,
       "rr": 2.38,
-      "ret6": 0.7453,
-      "rsi": 58.85,
+      "ret6": 0.7019,
+      "rsi": 62.08,
       "puntos": 69.5,
       "notas": [
         "Information Technology",
         "ventas -25%",
         "beneficios -50%",
-        "analistas +3%"
+        "analistas +2%"
       ]
     },
     {
       "ticker": "REGN",
       "sector": "Health Care",
-      "precio": 1043.34,
-      "stop": 933.7893,
+      "precio": 1049.51,
+      "stop": 939.3115,
       "stop_pct": 0.105,
-      "objetivo": 1304.175,
+      "objetivo": 1311.8875,
       "rr": 2.38,
-      "ret6": 0.6861,
-      "rsi": 65.16,
+      "ret6": 0.6619,
+      "rsi": 66.53,
       "puntos": 69.5,
       "notas": [
         "Health Care",
         "ventas +36%",
         "beneficios +36%",
-        "analistas +0%"
+        "analistas -1%"
       ]
     },
     {
       "ticker": "CRL",
       "sector": "Health Care",
-      "precio": 352.73,
-      "stop": 313.4738,
-      "stop_pct": 0.1113,
-      "objetivo": 440.9125,
-      "rr": 2.25,
-      "ret6": 0.6583,
-      "rsi": 57.77,
-      "puntos": 69.0,
+      "precio": 360.28,
+      "stop": 322.0578,
+      "stop_pct": 0.1061,
+      "objetivo": 450.35,
+      "rr": 2.36,
+      "ret6": 0.6699,
+      "rsi": 61.28,
+      "puntos": 69.4,
       "notas": [
         "Health Care",
         "ventas -2%",
         "beneficios +524%",
-        "analistas +2%"
+        "analistas -0%"
       ]
     },
     {
       "ticker": "PLTR",
       "sector": "Information Technology",
-      "precio": 207.83,
-      "stop": 182.7825,
-      "stop_pct": 0.1205,
-      "objetivo": 259.7875,
-      "rr": 2.07,
-      "ret6": 0.9374,
-      "rsi": 68.57,
-      "puntos": 68.3,
+      "precio": 208.16,
+      "stop": 184.3423,
+      "stop_pct": 0.1144,
+      "objetivo": 260.2,
+      "rr": 2.18,
+      "ret6": 0.8433,
+      "rsi": 68.74,
+      "puntos": 68.7,
       "notas": [
         "Information Technology",
         "ventas +96%",
@@ -81,50 +81,32 @@
     {
       "ticker": "SN",
       "sector": "Consumer Discretionary",
-      "precio": 244.66,
-      "stop": 214.7001,
-      "stop_pct": 0.1225,
-      "objetivo": 305.825,
-      "rr": 2.04,
-      "ret6": 0.7127,
-      "rsi": 53.71,
-      "puntos": 68.2,
+      "precio": 245.93,
+      "stop": 216.9165,
+      "stop_pct": 0.118,
+      "objetivo": 307.4125,
+      "rr": 2.12,
+      "ret6": 0.6949,
+      "rsi": 54.51,
+      "puntos": 68.5,
       "notas": [
         "Consumer Discretionary",
         "ventas +21%",
         "beneficios +80%",
-        "analistas +7%"
-      ]
-    },
-    {
-      "ticker": "PANW",
-      "sector": "Information Technology",
-      "precio": 496.6,
-      "stop": 426.9234,
-      "stop_pct": 0.1403,
-      "objetivo": 620.75,
-      "rr": 1.78,
-      "ret6": 0.6944,
-      "rsi": 71.43,
-      "puntos": 67.1,
-      "notas": [
-        "Information Technology",
-        "ventas +39%",
-        "beneficios +21%",
-        "analistas -12%"
+        "analistas +6%"
       ]
     },
     {
       "ticker": "CBOE",
       "sector": "Financials",
-      "precio": 373.1,
-      "stop": 333.9245,
+      "precio": 373.37,
+      "stop": 334.1661,
       "stop_pct": 0.105,
-      "objetivo": 466.375,
+      "objetivo": 466.7125,
       "rr": 2.38,
-      "ret6": 0.531,
-      "rsi": 56.4,
-      "puntos": 62.6,
+      "ret6": 0.5496,
+      "rsi": 56.58,
+      "puntos": 64.5,
       "notas": [
         "Financials",
         "ventas +19%",
@@ -135,19 +117,37 @@
     {
       "ticker": "FOXA",
       "sector": "Communication Services",
-      "precio": 72.78,
-      "stop": 65.1381,
+      "precio": 74.13,
+      "stop": 66.3463,
       "stop_pct": 0.105,
-      "objetivo": 90.975,
+      "objetivo": 92.6625,
       "rr": 2.38,
-      "ret6": 0.4961,
-      "rsi": 65.76,
-      "puntos": 59.1,
+      "ret6": 0.4862,
+      "rsi": 69.14,
+      "puntos": 58.1,
       "notas": [
         "Communication Services",
         "ventas +22%",
         "beneficios +67%",
-        "analistas +12%"
+        "analistas +10%"
+      ]
+    },
+    {
+      "ticker": "ICE",
+      "sector": "Financials",
+      "precio": 181.88,
+      "stop": 162.7826,
+      "stop_pct": 0.105,
+      "objetivo": 227.35,
+      "rr": 2.38,
+      "ret6": 0.4777,
+      "rsi": 62.36,
+      "puntos": 57.3,
+      "notas": [
+        "Financials",
+        "ventas +15%",
+        "beneficios +18%",
+        "analistas +11%"
       ]
     }
   ]
